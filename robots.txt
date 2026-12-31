@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hylabsolutions.github.io/sitemap.xml

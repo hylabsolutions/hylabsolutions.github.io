@@ -3,10 +3,12 @@
   var button = document.querySelector(".menu-toggle");
   var nav = document.querySelector(".primary-nav");
 
+  var labels = document.documentElement.lang === "fr" ? ["Ouvrir le menu", "Fermer le menu"] : ["Open navigation", "Close navigation"];
+
   function setMenu(open) {
     nav.classList.toggle("open", open);
     button.setAttribute("aria-expanded", String(open));
-    button.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+    button.setAttribute("aria-label", open ? labels[1] : labels[0]);
   }
   if (button && nav) {
     button.addEventListener("click", function () { setMenu(!nav.classList.contains("open")); });

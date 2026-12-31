@@ -219,3 +219,14 @@ table.compare { width: 100%; min-width: 720px; border-collapse: collapse; }
   .compare td::before { content: attr(data-label); display: block; font-weight: 700; color: var(--navy); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Language link, guides */
+.primary-nav .lang { color: var(--link); white-space: nowrap; }
+.others:has(> :nth-child(3)) { grid-template-columns: repeat(3, 1fr); }
+.page h3 { margin: 26px 0 6px; font-size: 19px; }
+.page .prose > .big { margin-top: 24px; }
+.page .prose > .ticks { margin-top: 14px; } .page .prose > .ticks + p { margin-top: 18px; }
+.page .prose > .cap { margin-top: 36px; }
+@media (max-width: 1140px) and (min-width: 961px) { .primary-nav { gap: 20px; font-size: 15px; } }
+@media (max-width: 380px) { .chat table { font-size: 11px; } .chat th, .chat td { padding-left: 3px; padding-right: 3px; overflow-wrap: anywhere; } }
+@media (max-width: 640px) { .others:has(> :nth-child(3)) { grid-template-columns: 1fr; } }
