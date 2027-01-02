@@ -230,3 +230,7 @@ table.compare { width: 100%; min-width: 720px; border-collapse: collapse; }
 @media (max-width: 1140px) and (min-width: 961px) { .primary-nav { gap: 20px; font-size: 15px; } }
 @media (max-width: 380px) { .chat table { font-size: 11px; } .chat th, .chat td { padding-left: 3px; padding-right: 3px; overflow-wrap: anywhere; } }
 @media (max-width: 640px) { .others:has(> :nth-child(3)) { grid-template-columns: 1fr; } }
+
+/* Home opening */
+.hero h1 { font-size: clamp(34px, 4.3vw, 56px); line-height: 1.12; }
+.model-line { max-width: 44em; margin-top: 32px; font-size: 19px; color: var(--navy); }
